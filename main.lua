@@ -357,19 +357,19 @@ local aftershockAnimationMetadata = {
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\HUHH.tga"] = {["nFrames"] = 47, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 2048, ["framerate"] = 25},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catYep.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 10},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catNope.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 10},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\xddkiss.tga"] = {["nFrames"] = 15, ["frameWidth"] = 64, ["frameHeight"] = 64, ["imageWidth"] = 64, ["imageHeight"] = 1024, ["framerate"] = 6},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\xddkiss.tga"] = {["nFrames"] = 15, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 6},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\bongoclown.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 6},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\bongohyper.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 18},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\duckSMH.tga"] = {["nFrames"] = 9, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 288, ["framerate"] = 10},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catSniffa.tga"] = {["nFrames"] = 59, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 1888, ["framerate"] = 10},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catshake.tga"] = {["nFrames"] = 16, ["frameWidth"] = 28, ["frameHeight"] = 28, ["imageWidth"] = 28, ["imageHeight"] = 448, ["framerate"] = 22},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\ratshake.tga"] = {["nFrames"] = 4, ["frameWidth"] = 87, ["frameHeight"] = 87, ["imageWidth"] = 87, ["imageHeight"] = 348, ["framerate"] = 16},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepebongo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepeplingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesaxo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetaco.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetangento.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catshake.tga"] = {["nFrames"] = 16, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 22},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\ratshake.tga"] = {["nFrames"] = 4, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 128, ["framerate"] = 16},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepebongo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepeplingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesaxo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetaco.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetangento.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\Jupijej.tga"] = {["nFrames"] = 16, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 16},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\rainbowPls.tga"] = {["nFrames"] = 32, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 1024, ["framerate"] = 16},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\PADORUPADORU.tga"] = {["nFrames"] = 4, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 128, ["framerate"] = 8},
@@ -441,43 +441,239 @@ remove_emotes(badEmotes, AllTwitchEmoteNames, TwitchEmotes_emoticons)
 
 table.sort(AllTwitchEmoteNames)
 
-local function escpattern(x)
-    return (
-        x:gsub('%+', '%%+')
-    :gsub('%-', '%%-'))
+-- animated emotes
+-- mostly yoinked from TwitchEmotes (TwitchEmotesAnimator.lua)
+-- TwitchEmotes only animates chat lines that have its own emotes in them (its pattern only
+-- matches Interface\AddOns\TwitchEmotes\Emotes) so ours just sat there frozen. we run the
+-- same thing but pointed at our emotes folder (works with EllesmereUI chat + Chattynator too)
+local issecretvalue = issecretvalue or function() return false end
+local AFTERSHOCK_EmotePattern = "|T(Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes[^|]-%.tga)([^|]*)|t"
+local AFTERSHOCK_FrameState = setmetatable({}, { __mode = "k" })
+local AFTERSHOCK_ChattynatorFrames = setmetatable({}, { __mode = "k" })
+local AFTERSHOCK_MirrorCallbacks = setmetatable({}, { __mode = "k" })
+local AFTERSHOCK_HookedChatFrames = setmetatable({}, { __mode = "k" })
+local replaceWidth, replaceHeight
+
+local function ReplaceEmote(imagepath, textureArgs)
+    local animdata = TwitchEmotes_animation_metadata[imagepath]
+    if animdata == nil then return nil end
+    local framenum = TwitchEmotes_GetCurrentFrameNum(animdata)
+    if replaceWidth ~= nil or replaceHeight ~= nil then
+        return TwitchEmotes_BuildEmoteFrameStringWithDimensions(imagepath, animdata, framenum,
+            replaceWidth, replaceHeight)
+    end
+    -- Preserve layout (including offsets) when animating a mirrored surface.
+    -- Only replace the vertical sprite coordinates in our full texture tags.
+    local top = framenum * animdata.frameHeight
+    local updated, count = textureArgs:gsub(
+        "^(:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:)[^:]*:[^:]*",
+        function(prefix) return prefix .. top .. ":" .. (top + animdata.frameHeight) end, 1)
+    if count == 0 then return nil end
+    return "|T" .. imagepath .. updated .. "|t"
 end
 
--- TwitchEmotesAnimator.lua
-hooksecurefunc("TwitchEmotesAnimator_UpdateEmoteInFontString", function(fontstring, widthOverride, heightOverride)
-    local txt = fontstring:GetText();
-    if issecretvalue and issecretvalue(txt) == true then return end -- Midnight: fontstring is protected during combat
-    if (txt ~= nil) then
-        for emoteTextureString in txt:gmatch("(|TInterface\\AddOns\\TwitchEmotes_Aftershock\\emotes.-|t)") do
-            local imagepath = emoteTextureString:match("|T(Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes.-.tga).-|t")
+-- This will update the texture escapesequence of an animated emote
+-- if it exsists in the contents of the fontstring
+local function UpdateEmoteInFontString(fontstring, widthOverride, heightOverride)
+    if not fontstring or (fontstring.IsForbidden and fontstring:IsForbidden()) then return end
+    local txt = fontstring:GetText()
+    if txt == nil or issecretvalue(txt) == true then return end
+    replaceWidth, replaceHeight = widthOverride, heightOverride
+    local nTxt = txt:gsub(AFTERSHOCK_EmotePattern, ReplaceEmote)
+    if nTxt ~= txt then
+        fontstring:SetText(nTxt)
+    end
+end
 
-            local animdata = TwitchEmotes_animation_metadata[imagepath];
-            if (animdata ~= nil) then
-                local framenum = TwitchEmotes_GetCurrentFrameNum(animdata);
-                local nTxt;
-                if(widthOverride ~= nil or heightOverride ~= nil) then
-                    nTxt = txt:gsub(escpattern(emoteTextureString),
-                        TwitchEmotes_BuildEmoteFrameStringWithDimensions(
-                        imagepath, animdata, framenum, widthOverride, heightOverride))
-                    else
-                        nTxt = txt:gsub(escpattern(emoteTextureString),
-                            TwitchEmotes_BuildEmoteFrameString(
-                            imagepath, animdata, framenum))
-                        end
+local function FontStringHasAnimatedEmote(fontstring)
+    if fontstring.IsForbidden and fontstring:IsForbidden() then return false end
+    local txt = fontstring:GetText()
+    if txt == nil or issecretvalue(txt) == true then return false end
+    for imagepath in txt:gmatch(AFTERSHOCK_EmotePattern) do
+        if TwitchEmotes_animation_metadata[imagepath] ~= nil then
+            return true
+        end
+    end
+    return false
+end
 
-                        if (fontstring.messageInfo ~= nil) then
-                            fontstring.messageInfo.message = nTxt
-                        end
-                        fontstring:SetText(nTxt);
-                        txt = nTxt;
-                    end
-                end
+local function GetFrameState(frame)
+    local state = AFTERSHOCK_FrameState[frame]
+    if state == nil then
+        state = { lineInfos = {}, lineCount = 0, animatedLines = {}, animatedCount = 0, animating = false, wasShown = false }
+        AFTERSHOCK_FrameState[frame] = state
+    end
+    return state
+end
+
+local function ShouldUpdateFrame(frame)
+    local state = GetFrameState(frame)
+    if not frame:IsShown() or frame.visibleLines == nil then
+        state.wasShown = false
+        return false
+    end
+
+    -- A frame that just became visible must be rescanned even if its lines did not change
+    local changed = not state.wasShown
+    state.wasShown = true
+
+    local lines = frame.visibleLines
+    local cached = state.lineInfos
+    local count = #lines
+    for i = 1, count do
+        local info = lines[i].messageInfo or lines[i]
+        if cached[i] ~= info then
+            cached[i] = info
+            changed = true
+        end
+    end
+    if count ~= state.lineCount then
+        for i = count + 1, state.lineCount do cached[i] = nil end
+        state.lineCount = count
+        changed = true
+    end
+
+    if changed then
+        local animated = state.animatedLines
+        local n = 0
+        for i = 1, count do
+            if FontStringHasAnimatedEmote(lines[i]) then
+                n = n + 1
+                animated[n] = i
             end
+        end
+        for i = n + 1, state.animatedCount do animated[i] = nil end
+        state.animatedCount = n
+        state.animating = n > 0
+    end
+    return state.animating
+end
+
+-- Ellesmere keeps Blizzard chat as the input/filter layer and renders a mirror.
+-- This private mapping is the only Ellesmere-specific dependency. Resolve it on
+-- use so late loading, new windows and passthrough mode need no lifecycle hooks.
+local function GetDisplayFrame(source)
+    local modules = EllesmereUI and EllesmereUI._ModuleNS
+    local module = type(modules) == "table" and modules.EllesmereUIChat
+    local windows = type(module) == "table" and module._chatWins
+    local window = type(windows) == "table" and windows[source]
+    local mirror = type(window) == "table" and window.smf
+    if type(mirror) == "table" and type(mirror.IsShown) == "function" and
+        not (mirror.IsForbidden and mirror:IsForbidden()) and
+        mirror:IsShown() and type(mirror.visibleLines) == "table" then
+        return mirror
+    end
+    return source
+end
+
+local function AnimationsEnabled()
+    return Emoticons_Settings and Emoticons_Settings["ENABLE_ANIMATEDEMOTES"]
+end
+
+local UpdateChatFrame
+UpdateChatFrame = function(source)
+    if not source or (source.IsForbidden and source:IsForbidden()) then return end
+    local frame = GetDisplayFrame(source)
+    local mirrored = frame ~= source
+    if mirrored and not AFTERSHOCK_MirrorCallbacks[frame] and
+        type(frame.AddOnDisplayRefreshedCallback) == "function" then
+        AFTERSHOCK_MirrorCallbacks[frame] = true
+        frame:AddOnDisplayRefreshedCallback(function()
+            -- A redraw can reuse the same messageInfo while replacing its text.
+            GetFrameState(frame).wasShown = false
+            if AnimationsEnabled() then UpdateChatFrame(source) end
         end)
+    end
+    if not ShouldUpdateFrame(frame) then return end
+    -- The mirror has different messageInfo objects from the hyperlink surface.
+    -- Pause this window while hovering an emote to keep its tooltip stable.
+    if mirrored and TwitchEmotes_HoverChatFrame == source then return end
+    local lines = frame.visibleLines
+    local state = GetFrameState(frame)
+    for n = 1, state.animatedCount do
+        local line = lines[state.animatedLines[n]]
+        if line and (not TwitchEmotes_HoverMessageInfo or
+            line.messageInfo ~= TwitchEmotes_HoverMessageInfo) then
+            if mirrored then
+                UpdateEmoteInFontString(line)
+            else
+                UpdateEmoteInFontString(line, 28, 28)
+            end
+        end
+    end
+end
+
+-- Chattynator recycles FontStrings without Blizzard messageInfo objects.
+-- Render is the invalidation boundary; animation never touches its log/cache.
+local function UpdateChattynatorFrame(frame, hyperlinkHandler)
+    if frame:IsForbidden() then return end
+    if not frame:IsVisible() then
+        GetFrameState(frame).wasShown = false
+        return
+    end
+    if TwitchEmotes_HoverChatFrame == hyperlinkHandler then return end
+    if not ShouldUpdateFrame(frame) then return end
+    local state = GetFrameState(frame)
+    for n = 1, state.animatedCount do
+        local line = frame.visibleLines[state.animatedLines[n]]
+        if line and line:IsShown() then
+            UpdateEmoteInFontString(line)
+        end
+    end
+end
+
+-- piggyback on TwitchEmotes finding Chattynator windows so we don't have to
+if type(TwitchEmotesAnimator_RegisterChattynatorFrame) == "function" then
+    hooksecurefunc("TwitchEmotesAnimator_RegisterChattynatorFrame", function(frame, hyperlinkHandler)
+        if AFTERSHOCK_ChattynatorFrames[frame] then return end
+        AFTERSHOCK_ChattynatorFrames[frame] = hyperlinkHandler
+        hooksecurefunc(frame, "Render", function()
+            GetFrameState(frame).wasShown = false
+            if AnimationsEnabled() then UpdateChattynatorFrame(frame, hyperlinkHandler) end
+        end)
+    end)
+end
+
+-- autocomplete + stats screen still go through TwitchEmotes, so just tag along
+-- (chat lines can get hit twice per tick but it's the same text so nothing happens)
+hooksecurefunc("TwitchEmotesAnimator_UpdateEmoteInFontString", UpdateEmoteInFontString)
+
+-- also yoinked from TwitchEmotes (TwitchEmotes.lua)
+local function SetupChatFrames()
+    for _, frameName in pairs(CHAT_FRAMES) do
+        local frame = _G[frameName]
+        if frame and not AFTERSHOCK_HookedChatFrames[frame] then
+            AFTERSHOCK_HookedChatFrames[frame] = true
+            -- Scrolling rebuilds the visible lines from the original message text
+            -- (animation frame 0). Re-apply the current frame right after the redraw.
+            if type(frame.RefreshDisplay) == "function" then
+                hooksecurefunc(frame, "RefreshDisplay", function(self)
+                    if AnimationsEnabled() then UpdateChatFrame(self) end
+                end)
+            end
+        end
+    end
+end
+
+-- our own little ticker, same ~30fps as TwitchEmotes
+local driver = CreateFrame("Frame")
+local sinceLastUpdate, nChatFrames = 0, -1
+driver:SetScript("OnUpdate", function(self, elapsed)
+    if #CHAT_FRAMES ~= nChatFrames then
+        nChatFrames = #CHAT_FRAMES
+        SetupChatFrames()
+    end
+    if not AnimationsEnabled() then return end
+    sinceLastUpdate = sinceLastUpdate + elapsed
+    if sinceLastUpdate < 0.033 then return end
+    sinceLastUpdate = 0
+    for _, frameName in pairs(CHAT_FRAMES) do
+        UpdateChatFrame(_G[frameName])
+    end
+    for frame, handler in pairs(AFTERSHOCK_ChattynatorFrames) do
+        UpdateChattynatorFrame(frame, handler)
+    end
+end)
 
 -- slash commands
 SLASH_AFTERSHOCKEMOTES1 = '/aftershock'
