@@ -357,19 +357,19 @@ local aftershockAnimationMetadata = {
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\HUHH.tga"] = {["nFrames"] = 47, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 2048, ["framerate"] = 25},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catYep.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 10},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catNope.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 10},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\xddkiss.tga"] = {["nFrames"] = 15, ["frameWidth"] = 64, ["frameHeight"] = 64, ["imageWidth"] = 64, ["imageHeight"] = 1024, ["framerate"] = 6},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\xddkiss.tga"] = {["nFrames"] = 15, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 6},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\bongoclown.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 6},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\bongohyper.tga"] = {["nFrames"] = 2, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 64, ["framerate"] = 18},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\duckSMH.tga"] = {["nFrames"] = 9, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 288, ["framerate"] = 10},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catSniffa.tga"] = {["nFrames"] = 59, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 1888, ["framerate"] = 10},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catshake.tga"] = {["nFrames"] = 16, ["frameWidth"] = 28, ["frameHeight"] = 28, ["imageWidth"] = 28, ["imageHeight"] = 448, ["framerate"] = 22},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\ratshake.tga"] = {["nFrames"] = 4, ["frameWidth"] = 87, ["frameHeight"] = 87, ["imageWidth"] = 87, ["imageHeight"] = 348, ["framerate"] = 16},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepebongo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepeplingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesaxo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetaco.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
-    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetangento.tga"] = {["nFrames"] = 2, ["frameWidth"] = 39, ["frameHeight"] = 39, ["imageWidth"] = 39, ["imageHeight"] = 78, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\catshake.tga"] = {["nFrames"] = 16, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 22},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\ratshake.tga"] = {["nFrames"] = 4, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 128, ["framerate"] = 16},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepebongo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepeplingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesaxo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetaco.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepesingo.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\pepetangento.tga"] = {["nFrames"] = 2, ["frameWidth"] = 40, ["frameHeight"] = 40, ["imageWidth"] = 40, ["imageHeight"] = 80, ["framerate"] = 4},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\Jupijej.tga"] = {["nFrames"] = 16, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 512, ["framerate"] = 16},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\rainbowPls.tga"] = {["nFrames"] = 32, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 1024, ["framerate"] = 16},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\PADORUPADORU.tga"] = {["nFrames"] = 4, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 128, ["framerate"] = 8},
@@ -454,14 +454,6 @@ local AFTERSHOCK_MirrorCallbacks = setmetatable({}, { __mode = "k" })
 local AFTERSHOCK_HookedChatFrames = setmetatable({}, { __mode = "k" })
 local replaceWidth, replaceHeight
 
--- grab display sizes from our pack ("path.tga:28:28") so mirrored chat doesn't show
--- animated emotes at their raw sprite size (ratshake was 87x87 lol)
-local AFTERSHOCK_DisplaySize = {}
-for _, pathAndSize in pairs(aftershockPack) do
-    local path, w, h = pathAndSize:match("^(.-%.tga):(%d+):(%d+)$")
-    if path then AFTERSHOCK_DisplaySize[path] = w .. ":" .. h end
-end
-
 local function ReplaceEmote(imagepath, textureArgs)
     local animdata = TwitchEmotes_animation_metadata[imagepath]
     if animdata == nil then return nil end
@@ -477,11 +469,6 @@ local function ReplaceEmote(imagepath, textureArgs)
         "^(:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:[^:]*:)[^:]*:[^:]*",
         function(prefix) return prefix .. top .. ":" .. (top + animdata.frameHeight) end, 1)
     if count == 0 then return nil end
-    -- our addition: squish it down to the pack size
-    local size = AFTERSHOCK_DisplaySize[imagepath]
-    if size then
-        updated = updated:gsub("^:[^:]*:[^:]*", ":" .. size, 1)
-    end
     return "|T" .. imagepath .. updated .. "|t"
 end
 
