@@ -173,6 +173,7 @@ local aftershockPack = {
     ["rgbNOOO"] = "Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\rgbNOOO.tga:28:28",
     ["peepoBaton"] = "Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\peepoBaton.tga:28:28",
     [":damn:"] = "Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\damn.tga:28:28",
+    ["deadsum"] = "Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\deadsum.tga:28:28",
 }
 
 aftershockEmotes = {
@@ -351,6 +352,7 @@ aftershockEmotes = {
     ["rgbNOOO"] = "rgbNOOO",
     ["peepoBaton"] = "peepoBaton",
     [":damn:"] = ":damn:",
+    ["deadsum"] = "deadsum",
 }
 
 local aftershockAnimationMetadata = {
@@ -391,6 +393,7 @@ local aftershockAnimationMetadata = {
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\AREYOUAFISH.tga"] = {["nFrames"] = 29, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 928, ["framerate"] = 10},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\PogFish.tga"] = {["nFrames"] = 21, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 672, ["framerate"] = 20},
     ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\TheVoices.tga"] = {["nFrames"] = 101, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 3232, ["framerate"] = 17},
+    ["Interface\\AddOns\\TwitchEmotes_Aftershock\\emotes\\deadsum.tga"] = {["nFrames"] = 28, ["frameWidth"] = 32, ["frameHeight"] = 32, ["imageWidth"] = 32, ["imageHeight"] = 896, ["framerate"] = 10},
 }
 
 
